@@ -370,7 +370,7 @@ pytest tests/test_grammar.py
 
 ## 8. Demo
 
-- **Video Demo:** [Thêm link video demo tại đây]
+- **Video Demo:** 
 - **GitHub Repository:** https://github.com/leducvu192005/AppLearnEnglishIOS
 
 ---
