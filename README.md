@@ -14,74 +14,87 @@ Dự án sử dụng **Swift, SwiftUI, Firebase, FastAPI và PyTorch**, đồng 
 
 1. Trang chủ (Home)
 
-<img width="926" height="2022" alt="image" src="https://github.com/user-attachments/assets/ee18344c-d7a0-447a-9f22-ebd0be083510" />
+## Giao diện người dùng (User Interface)
 
+### 1. Trang chủ (Home)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ee18344c-d7a0-447a-9f22-ebd0be083510" width="280" alt="Trang chủ" />
+</p>
 
-2. Từ vựng (Vocabulary)
-<img width="992" height="1990" alt="image" src="https://github.com/user-attachments/assets/c4e3055c-08e3-43ed-bb6e-9bae131bf8fc" />
+### 2. Từ vựng (Vocabulary)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c4e3055c-08e3-43ed-bb6e-9bae131bf8fc" width="280" alt="Từ vựng" />
+</p>
 
+### 3. Chi tiết từ vựng (Vocabulary Detail)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c214ec1b-eb9a-4a04-8233-9562adf94cd0" width="280" alt="Chi tiết từ vựng" />
+</p>
 
+### 4. Luyện tập từ vựng (Vocabulary Practice)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/661d7691-4ccd-493e-9f31-6e221790f47e" width="280" alt="Luyện tập từ vựng" />
+</p>
 
-3. Chi tiết từ vựng (Vocabulary Detail)
-<img width="996" height="1956" alt="image" src="https://github.com/user-attachments/assets/c214ec1b-eb9a-4a04-8233-9562adf94cd0" />
+### 5. Luyện trắc nghiệm (Quiz)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c36b9188-fee8-456c-8b23-7139496acd67" width="280" alt="Luyện trắc nghiệm" />
+</p>
 
+### 6. Luyện nghe (Listening)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e8e8993c-bbfe-43ec-b2f3-b6cc227325bc" width="280" alt="Luyện nghe" />
+</p>
 
+### 7. Gia sư AI (AI Chat Tutor)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/efedc801-ae08-4d23-a4c7-85b84996040f" width="280" alt="Gia sư AI" />
+</p>
 
-4. Luyện tập (Vocabulary Practice)
+### 8. Kiểm tra ngữ pháp (Grammar Checker)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/63c4860a-fcca-4808-bf93-caa88ec0518f" width="280" alt="Kiểm tra ngữ pháp" />
+</p>
 
-<img width="978" height="1998" alt="image" src="https://github.com/user-attachments/assets/661d7691-4ccd-493e-9f31-6e221790f47e" />
-5. Luyện trắc nghiệm
+### 9. Hồ sơ cá nhân (Profile)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/8143cb1b-9e03-48b7-9d54-de795d18372d" width="280" alt="Hồ sơ cá nhân" />
+</p>
 
-<img width="970" height="1980" alt="image" src="https://github.com/user-attachments/assets/c36b9188-fee8-456c-8b23-7139496acd67" />
+### 10. Nâng cấp tài khoản PRO (PRO Subscription)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c2869399-516c-468c-ad80-ad7bb4dff003" width="280" alt="Nâng cấp PRO" />
+</p>
 
-6. Luyện nghe (Listening)
+### 11. Trang quản trị (Admin Dashboard)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d81c855d-6391-4af0-a91f-6c19ac0b2988" width="750" alt="Admin Dashboard" />
+</p>
 
-<img width="1018" height="2000" alt="image" src="https://github.com/user-attachments/assets/e8e8993c-bbfe-43ec-b2f3-b6cc227325bc" />
+### 12. Quản lý từ vựng (Vocabulary Management)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3c5f516c-606e-4a9a-932b-d1a4899284a5" width="750" alt="Quản lý từ vựng" />
+</p>
 
+### 13. Quản lý bài kiểm tra (Quiz Management)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/41f907cc-d066-4d41-a0e1-d49264824b7b" width="750" alt="Quản lý Quiz" />
+</p>
 
+### 14. Quản lý bài nghe (Listening Management)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/734ad52c-ff7f-4faf-9883-6a37b6452783" width="750" alt="Quản lý bài nghe" />
+</p>
 
-7. Gia sư AI (AI Chat Tutor)
+### 15. Quản lý người dùng (User Management)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/dac40e24-c169-4e48-b2f6-42c90ed04512" width="750" alt="Quản lý người dùng" />
+</p>
 
-<img width="982" height="1962" alt="image" src="https://github.com/user-attachments/assets/efedc801-ae08-4d23-a4c7-85b84996040f" />
-
-
-8. Kiểm tra ngữ pháp (Grammar Checker)
-
-<img width="1012" height="2022" alt="image" src="https://github.com/user-attachments/assets/63c4860a-fcca-4808-bf93-caa88ec0518f" />
-
-
-9. Hồ sơ cá nhân (Profile)
-
-<img width="1062" height="2042" alt="image" src="https://github.com/user-attachments/assets/8143cb1b-9e03-48b7-9d54-de795d18372d" />
-
-
-10. Nâng cấp tài khoản PRO (PRO Subscription)
-
-<img width="1090" height="2036" alt="image" src="https://github.com/user-attachments/assets/c2869399-516c-468c-ad80-ad7bb4dff003" />
-
-
-11. Trang quản trị (Admin Dashboard)
-
-<img width="3420" height="2214" alt="image" src="https://github.com/user-attachments/assets/d81c855d-6391-4af0-a91f-6c19ac0b2988" />
-
-
-12. Quản lý từ vựng
-<img width="3420" height="2214" alt="image" src="https://github.com/user-attachments/assets/3c5f516c-606e-4a9a-932b-d1a4899284a5" />
-
-
-13. Quản lí quiz
-<img width="3420" height="2214" alt="image" src="https://github.com/user-attachments/assets/41f907cc-d066-4d41-a0e1-d49264824b7b" />
-
-14.Quản lí bài nghe
-<img width="3420" height="2214" alt="image" src="https://github.com/user-attachments/assets/734ad52c-ff7f-4faf-9883-6a37b6452783" />
-
-15.Quản lí user
-<img width="3420" height="2214" alt="image" src="https://github.com/user-attachments/assets/dac40e24-c169-4e48-b2f6-42c90ed04512" />
-
-14.Quản lí thông báo 
-<img width="3420" height="2214" alt="image" src="https://github.com/user-attachments/assets/30092f57-8b01-44d9-8d77-9c32f2ef0c6c" />
-
-
+### 16. Quản lý thông báo (Notification Management)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/30092f57-8b01-44d9-8d77-9c32f2ef0c6c" width="750" alt="Quản lý thông báo" />
+</p>
 ## 2. Tính năng chính (Features)
 
 ### 2.1. Đăng nhập và quản lý người dùng
