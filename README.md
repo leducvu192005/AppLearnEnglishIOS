@@ -13,15 +13,13 @@ Dự án sử dụng **Swift, SwiftUI, Firebase, FastAPI và PyTorch**, đồng 
 ### 1.1. Giao diện đăng nhập (Login)
 
 <p align="center">
-  <img src="<img width="958" height="1992" alt="image" src="https://github.com/user-attachments/assets/e4c89d35-6adb-4e6b-a647-a45402027338" />
-" width="280" alt="Giao diện đăng nhập" />
+  <img src="https://github.com/user-attachments/assets/e4c89d35-6adb-4e6b-a647-a45402027338" width="280" alt="Giao diện đăng nhập" />
 </p>
 
 ### 1.2. Giao diện đăng ký (Register)
 
 <p align="center">
-  <img src="<img width="954" height="1978" alt="image" src="https://github.com/user-attachments/assets/709c980b-a8dc-4281-9cd9-ea44aa2a4433" />
-" width="280" alt="Giao diện đăng ký" />
+  <img src="https://github.com/user-attachments/assets/709c980b-a8dc-4281-9cd9-ea44aa2a4433" width="280" alt="Giao diện đăng ký" />
 </p>
 
 
