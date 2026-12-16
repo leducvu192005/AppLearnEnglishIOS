@@ -62,12 +62,13 @@ Dự án sử dụng **Swift, SwiftUI, Firebase, FastAPI và PyTorch**, đồng 
   <img src="https://github.com/user-attachments/assets/e8e8993c-bbfe-43ec-b2f3-b6cc227325bc" width="280" alt="Luyện nghe" />
 </p>
 
+
 ### 2.7. Gia sư AI (AI Chat Tutor)
 
 <p align="center">
-  <img src="<img width="930" height="1950" alt="image" src="https://github.com/user-attachments/assets/2b5a2a8b-c4b7-43ad-a802-0b7b91a71561" />
-" width="280" alt="Gia sư AI" />
+  <img src="https://github.com/user-attachments/assets/2b5a2a8b-c4b7-43ad-a802-0b7b91a71561" width="280" alt="Gia sư AI" />
 </p>
+
 
 ### 2.8. Kiểm tra ngữ pháp (Grammar Checker)
 
